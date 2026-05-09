@@ -8,7 +8,7 @@
 
 ## Arayüz Görüntüsü
 
-![K0sper Hesap Programı Arayüzü](screenshots/arayuz.png)
+![K0sper Hesap Programı Arayüzü](https://raw.githubusercontent.com/SegeSystems/K0sper-Hesap-Programi/refs/heads/main/arayuz.png)
 
 ## Özellikler
 
